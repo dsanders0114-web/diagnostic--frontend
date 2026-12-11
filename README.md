@@ -119,3 +119,15 @@ For business process analysis, custom AI workflows, integrations and human-in-th
 
 A software license must be selected and added to this repository before reuse or redistribution is offered. Public visibility alone does not grant those permissions. Third-party components remain subject to their respective terms.
 tps://nextjs.org/docs/app/building-your-application/deploying) for more details.
+
+## License
+
+This project is licensed under the MIT License.
+
+See the [LICENSE](LICENSE) file for details.
+
+Users are responsible for their own API costs, hosting,
+technical documentation, and deployment configuration.
+
+Diagnostic Copilot is provided as a decision-support tool
+and does not replace qualified professional judgment.
