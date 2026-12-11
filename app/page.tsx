@@ -31,7 +31,7 @@ export default function Home() {
     setIsLoading(true);
 
     try {
-      const response = await fetch("http://https://diagnostic-backend-g9vr.onrender.com/api/diagnose", {
+      const response = await fetch(`${process.env.NEXT_PUBLIC_API_URL}/api/diagnose`, {
         method: "POST",
         headers: { "Content-Type": "application/json" },
         body: JSON.stringify({ 
