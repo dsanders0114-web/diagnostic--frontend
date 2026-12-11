@@ -111,7 +111,7 @@ This project demonstrates one application of a broader approach: identify operat
 For business process analysis, custom AI workflows, integrations and human-in-the-loop automation projects:
 
 - LinkedIn: https://www.linkedin.com/company/117154204/admin/dashboard/
-- Upwork: [ADD_YOUR_UPWORK_PROFILE_URL](https://www.upwork.com/freelancers/~015bb64c29a440b671?viewMode=1)
+- Upwork:(https://www.upwork.com/freelancers/~015bb64c29a440b671?viewMode=1)
 
 **Better processes. Smarter automation. Humans in control.**
 
