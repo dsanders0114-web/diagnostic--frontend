@@ -109,13 +109,32 @@ export default function Home() {
       <header className="w-full p-6 border-b border-[#111E2D] flex items-center justify-between">
         <div>
           <h1 className="text-2xl font-bold text-[#D4AF37]">Diagnostic Copilot</h1>
-          <p className="text-sm text-gray-400">Tier-3 Engineering Logic Engine</p>
+          <p className="text-sm text-gray-400">
+  AI-Powered Diagnostic Decision Support
+</p>
         </div>
         <div className="flex items-center gap-2">
           <div className="w-2 h-2 rounded-full bg-green-500 animate-pulse"></div>
           <span className="text-sm text-gray-400">System Online</span>
         </div>
       </header>
+            {/* Safety and Human Oversight Notice */}
+      <div
+        role="note"
+        className="w-full bg-[#111E2D] border-b border-[#D4AF37]/30 px-6 py-3"
+      >
+        <p className="text-xs text-gray-300 text-center">
+          <span className="font-semibold text-[#D4AF37]">
+            Human Verification Required:
+          </span>{" "}
+          Diagnostic Copilot provides AI-assisted technical
+          recommendations for informational purposes.
+          All recommendations must be verified by qualified
+          personnel before implementation.
+          Always follow applicable safety procedures and
+          manufacturer documentation.
+        </p>
+      </div>
 
       <div className="flex-1 overflow-y-auto p-6 flex flex-col gap-6 max-w-4xl w-full mx-auto">
         {messages.map((msg, idx) => (
